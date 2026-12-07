@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Costa 53 · Monte Hermoso</title>
+<meta name="description" content="Casa en Monte Hermoso, en el centro y a 20 metros del mar. 4 dormitorios, 9 personas máximo, 2 baños, garage doble.">
+<meta property="og:title" content="Casa Costa 53 · Monte Hermoso">
+<meta property="og:description" content="En el centro, a 20 metros del mar. 4 dormitorios · 9 personas máximo · 2 baños · garage doble.">
+<meta property="og:image" content="img/galeria-entrada.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+dialog#visor{width:100vw;height:100vh;height:100dvh;max-width:100vw;max-height:100dvh;margin:0;padding:0;border:0;background:rgba(14,14,13,.96);color:#fff;font-family:Inter,system-ui,sans-serif;overflow:hidden}
+dialog#visor[open]{display:flex;flex-direction:column}
+dialog#visor::backdrop{background:rgba(14,14,13,.96)}
+.vtop{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;gap:12px}
+#vcount,#vcap{margin:0;font-size:15px;color:#D9D6CF}#vcap{padding:14px 18px 20px;text-align:center}
+.vmid{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 12px}
+#vimg{max-width:calc(100% - 140px);max-height:calc(100dvh - 150px);object-fit:contain;border-radius:8px;display:block}
+#visor button{flex-shrink:0;width:52px;height:52px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+@media (max-width:600px){.vmid{position:relative;padding:0}#vimg{max-width:100%}#vprev,#vnext{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.45)!important}#vprev{left:8px}#vnext{right:8px}}
+
+body{margin:0;background:#FBFAF7}
+a{color:#1D6763}a:hover{color:#124744}
+.ph{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+@media (max-width:600px){button[style*="span 2"]{grid-column:auto!important;grid-row:auto!important;min-height:0!important}button[style*="span 2"] img{aspect-ratio:4/3!important;height:auto!important}h1{font-size:32px!important}}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid #E2DED6;border-radius:999px;font-size:15.5px;color:#2B2A27;background:#fff}
+dialog::backdrop{background:rgba(14,14,13,.96)}
+.lvl{margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#1D6763}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #22211F; background: #FBFAF7; min-height: 100vh">
+<div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 80px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+
+<header style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #1D6763">Monte Hermoso · Centro · A 20 metros del mar</p>
+<h1 style="margin: 0; font-family: Manrope, sans-serif; font-size: 44px; line-height: 1.1; font-weight: 800; letter-spacing: -.02em">Casa luminosa a pasos de la playa, con galería, parrilla y jardín</h1>
+<p style="margin: 0; font-size: 19px; color: #5E5A53">Costa 53, Monte Hermoso · 4 dormitorios · 9 personas máximo · 2 baños · garage doble</p>
+</header>
+
+<section style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px">
+<button type="button" data-foto="1" aria-label="Ver en grande: Galería de entrada con sillas" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px; grid-column: span 2; grid-row: span 2; min-height: 320px"><img src="img/galeria-entrada.jpg" alt="Galería de entrada con sillas" class="ph" style="aspect-ratio: auto; height: 100%"></button>
+<button type="button" data-foto="2" aria-label="Ver en grande: Living con salamandra" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/living1.jpg" alt="Living con salamandra" class="ph"></button>
+<button type="button" data-foto="12" aria-label="Ver en grande: Galería del fondo con mesa" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/galeria-fondo1.jpg" alt="Galería del fondo con mesa" class="ph"></button>
+<button type="button" data-foto="15" aria-label="Ver en grande: Suite principal" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/suite1.jpg" alt="Suite principal" class="ph"></button>
+<button type="button" data-foto="7" aria-label="Ver en grande: Cocina" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/cocina1.jpg" alt="Cocina" class="ph"></button>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px">
+<div style="background: #fff; border: 1px solid #E8E4DC; border-radius: 14px; padding: 18px"><p style="margin: 0; font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">4</p><p style="margin: 4px 0 0; font-size: 16px; color: #5E5A53">dormitorios, uno en suite</p></div>
+<div style="background: #fff; border: 1px solid #E8E4DC; border-radius: 14px; padding: 18px"><p style="margin: 0; font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">9</p><p style="margin: 4px 0 0; font-size: 16px; color: #5E5A53">personas máximo</p></div>
+<div style="background: #fff; border: 1px solid #E8E4DC; border-radius: 14px; padding: 18px"><p style="margin: 0; font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">2</p><p style="margin: 4px 0 0; font-size: 16px; color: #5E5A53">baños</p></div>
+<div style="background: #fff; border: 1px solid #E8E4DC; border-radius: 14px; padding: 18px"><p style="margin: 0; font-family: Manrope, sans-serif; font-size: 30px; font-weight: 800">20 m</p><p style="margin: 4px 0 0; font-size: 16px; color: #5E5A53">del mar, en el centro</p></div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-size: 26px; font-weight: 800">Lo que suma esta casa</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px 32px">
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 17c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 21c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M12 13V4M12 4c-4 0-7 2.5-8 5h16c-1-2.5-4-5-8-5z"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">A 20 metros del mar, en el centro</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Se baja caminando a la playa en un minuto, y el centro de Monte Hermoso queda a mano para todo, sin necesidad de auto.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9zM12 12v9M8 21h8"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Equipada para ir a la playa</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Sombrillas, reposeras y juegos de playa para los chicos, listos para bajar al mar. A la vuelta, ducha en el garage para sacarse la arena.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 5 4 5 9a5 5 0 0 1-10 0c0-3 2-4 2-7 1 1 2 2 3 4"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Dos parrillas, adentro y afuera</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Una en el comedor para los días frescos y/o lluviosos, y otra en la galería del fondo con barra y mesa para 8, frente al jardín.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v10H3zM3 11h18M3 15h18"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Descanso de verdad</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Todas las habitaciones tienen persianas que oscurecen por completo. Camas dobles con sommier y blancos incluidos: sábanas y toallas nuevas.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Casa con alarma</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Para disfrutar la playa y salir tranquilos.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12c-4 0-7-3-7-7 4 0 7 3 7 7zm0 0c4 0 7-3 7-7-4 0-7 3-7 7z"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Galería al frente con vista parcial al mar</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Con sillas y mesita para el mate o el desayuno. Entre las casas se alcanza a ver un poco el mar.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M7 20v-4M17 20v-6M7 16c-2 0-3-1.5-3-3s1.5-3 3-3 3 1.5 3 3-1 3-3 3zM17 14c-2.5 0-4-2-4-4s1.5-4 4-4 4 2 4 4-1.5 4-4 4z"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Jardín</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Patio privado con césped en el fondo, con mesa y sillas, junto a la galería con parrilla.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9h16v12M8 13h8M8 17h8"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Salamandra y aire acondicionado</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Salamandra a leña en el living, aire split en el comedor y calefactor junto a la escalera.</p></div></div>
+<div style="display: flex; gap: 14px"><svg width="26" height="26" style="flex-shrink: 0; margin-top: 1px" viewBox="0 0 24 24" fill="none" stroke="#1D6763" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M5 18V9h14v9M7 18v2M17 18v2M8 13h8"/></svg><div><p style="margin: 0; font-weight: 600; font-size: 18px">Garage doble con ducha</p><p style="margin: 4px 0 0; font-size: 17px; color: #5E5A53; line-height: 1.5">Garage doble cubierto (9 x 2,80 m), con ducha para sacarse la arena al volver de la playa.</p></div></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-size: 26px; font-weight: 800">Dónde se duerme</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px"><button type="button" data-foto="15" aria-label="Ver en grande: Suite principal" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/suite1.jpg" alt="Suite principal" class="ph"></button><p class="lvl">Planta inferior</p><p style="margin: 0; font-weight: 600; font-size: 18px">Suite principal</p><p style="margin: 0; font-size: 16px; color: #5E5A53">1 cama doble con sommier · baño en suite</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><button type="button" data-foto="19" aria-label="Ver en grande: Dormitorio 2" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio2-a.jpg" alt="Dormitorio 2" class="ph"></button><p class="lvl">Planta alta</p><p style="margin: 0; font-weight: 600; font-size: 18px">Dormitorio 2</p><p style="margin: 0; font-size: 16px; color: #5E5A53">1 cama doble con sommier</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><button type="button" data-foto="21" aria-label="Ver en grande: Dormitorio 3 con cuchetas" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio3.jpg" alt="Dormitorio 3 con cuchetas" class="ph"></button><p class="lvl">Planta alta</p><p style="margin: 0; font-weight: 600; font-size: 18px">Dormitorio 3</p><p style="margin: 0; font-size: 16px; color: #5E5A53">2 cuchetas · 4 camas simples</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><button type="button" data-foto="22" aria-label="Ver en grande: Dormitorio 4" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio4-a.jpg" alt="Dormitorio 4" class="ph"></button><p class="lvl">Garage</p><p style="margin: 0; font-weight: 600; font-size: 18px">Dormitorio 4</p><p style="margin: 0; font-size: 16px; color: #5E5A53">1 cama simple · vista al jardín</p></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid #E2DED6; padding-top: 32px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-size: 26px; font-weight: 800">Recorrido por ambientes</h2>
+<p style="margin: 0; font-size: 18px; color: #5E5A53">Cada espacio de la casa, planta por planta, con sus fotos y lo que incluye.</p>
+</div>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta principal</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Galería de entrada</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="0" aria-label="Ver en grande: Frente completo de la casa con cobertizo y lugar para el auto" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/frente.jpg" alt="Frente completo de la casa con cobertizo y lugar para el auto" class="ph"></button><button type="button" data-foto="1" aria-label="Ver en grande: Galería de entrada" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/galeria-entrada.jpg" alt="Galería de entrada" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Al frente, un jardín con cerco blanco y un cobertizo donde se deja el auto. Se entra por una galería techada con sillas y mesita, desde donde se alcanza a ver un poco el mar, ideal para el mate o una charla a la sombra.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Vista parcial al mar</span><span class="chip">Galería techada</span><span class="chip">Cobertizo para el auto</span><span class="chip">Jardín al frente</span><span class="chip">Juego de sillas y mesa</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta principal</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Living</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="2" aria-label="Ver en grande: Living con salamandra y sillón" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/living1.jpg" alt="Living con salamandra y sillón" class="ph"></button><button type="button" data-foto="3" aria-label="Ver en grande: Living integrado al comedor" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/living2.jpg" alt="Living integrado al comedor" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Amplio y luminoso, con techo a dos aguas de vigas blancas. Sillón grande en L, mesa ratona y salamandra a leña. Se integra con el comedor y la cocina. En el mueble azul hay muchos juegos de mesa: cartas, UNO, dados, lápices para colorear y más, para las noches o los días de lluvia.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Salamandra a leña</span><span class="chip">Sillón en L</span><span class="chip">Televisor</span><span class="chip">Techos altos</span><span class="chip">Ambiente integrado</span><span class="chip">Juegos de mesa</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta principal</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Comedor</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="4" aria-label="Ver en grande: Comedor integrado al jardín por dos puertas ventana" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/comedor1.jpg" alt="Comedor integrado al jardín por dos puertas ventana" class="ph"></button><button type="button" data-foto="5" aria-label="Ver en grande: Comedor con mesa para ocho" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/comedor2.jpg" alt="Comedor con mesa para ocho" class="ph"></button><button type="button" data-foto="6" aria-label="Ver en grande: Parrilla interior en el comedor" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/parrilla-interior.jpg" alt="Parrilla interior en el comedor" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Mesa para 8 bajo lámparas de mimbre. Dos puertas ventana abren directo a la galería y al jardín, así el comedor y el patio funcionan como un solo espacio. Se comunica también con la cocina por el desayunador. Además tiene parrilla, para hacer asados también en días de viento o lluvia. Aire acondicionado split.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Parrilla interior</span><span class="chip">Mesa para 8</span><span class="chip">Aire acondicionado</span><span class="chip">2 puertas ventana al jardín</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta principal</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Cocina</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="7" aria-label="Ver en grande: Cocina con mesada de granito" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/cocina1.jpg" alt="Cocina con mesada de granito" class="ph"></button><button type="button" data-foto="8" aria-label="Ver en grande: Cocina con heladera y alacenas" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/cocina2.jpg" alt="Cocina con heladera y alacenas" class="ph"></button><button type="button" data-foto="9" aria-label="Ver en grande: Espacio de guardado junto a la cocina" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/cocina3.jpg" alt="Espacio de guardado junto a la cocina" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Cocina en L totalmente equipada, con mesada de granito, doble bacha y desayunador con banquetas. Tiene ollas, vajilla y todo lo necesario para cocinar. Mucho guardado en bajo mesada y alacenas, ventana al patio y, al lado, un espacio extra con placard y termotanque.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Totalmente equipada</span><span class="chip">Ollas y vajilla</span><span class="chip">Cocina a gas con horno</span><span class="chip">Microondas</span><span class="chip">Heladera con freezer</span><span class="chip">Cafetera</span><span class="chip">Tostadora</span><span class="chip">Pava</span><span class="chip">Campana</span><span class="chip">Desayunador</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Baño</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="10" aria-label="Ver en grande: Baño con vanitory" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/bano-a.jpg" alt="Baño con vanitory" class="ph"></button><button type="button" data-foto="11" aria-label="Ver en grande: Sector de inodoro y bidet" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/bano-b.jpg" alt="Sector de inodoro y bidet" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Baño con ducha, vanitory y espejo grande con luces. El inodoro y el bidet están en un sector aparte con puerta propia, así el lavatorio y el espejo se pueden usar al mismo tiempo, con más comodidad y privacidad.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Ducha</span><span class="chip">Vanitory con guardado</span><span class="chip">Inodoro y bidet separados</span><span class="chip">Toallas incluidas</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta principal · exterior</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Galería del fondo, parrilla y jardín</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px"><button type="button" data-foto="12" aria-label="Ver en grande: Galería con mesa larga" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/galeria-fondo1.jpg" alt="Galería con mesa larga" class="ph"></button><button type="button" data-foto="13" aria-label="Ver en grande: Galería y jardín con césped" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/galeria-fondo2.jpg" alt="Galería y jardín con césped" class="ph"></button><button type="button" data-foto="14" aria-label="Ver en grande: Parrilla con barra de madera" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/parrilla-exterior.jpg" alt="Parrilla con barra de madera" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">El corazón de la casa en verano: una galería techada con mesa larga para 8, parrilla de ladrillo con barra de madera y salida directa al jardín con césped.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Parrilla</span><span class="chip">Barra de apoyo</span><span class="chip">Mesa para 8</span><span class="chip">Jardín con césped</span><span class="chip">Luz exterior</span><span class="chip">Tendedero</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta inferior</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Suite principal</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px"><button type="button" data-foto="15" aria-label="Ver en grande: Suite con cama doble" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/suite1.jpg" alt="Suite con cama doble" class="ph"></button><button type="button" data-foto="16" aria-label="Ver en grande: Suite con placares y televisor" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/suite2.jpg" alt="Suite con placares y televisor" class="ph"></button><button type="button" data-foto="17" aria-label="Ver en grande: Baño de la suite" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/suite-bano.jpg" alt="Baño de la suite" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Sola en la planta inferior, con toda la privacidad. Cama doble con sommier, mesas de luz, cómoda y placares empotrados de pared a pared. Tiene televisor, persiana blackout y baño en suite con ducha, vanitory y espejo grande.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Sommier doble</span><span class="chip">Baño en suite</span><span class="chip">Placares empotrados</span><span class="chip">Televisor</span><span class="chip">Persiana blackout</span><span class="chip">Blancos incluidos</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta alta</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Escalera a la planta alta</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="18" aria-label="Ver en grande: Escalera que une el comedor con la planta alta" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/escalera.jpg" alt="Escalera que une el comedor con la planta alta" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Desde la cocina y el comedor, una escalera corta, de pocos escalones (en la foto parece más larga por el ángulo), sube a la planta alta, donde están el dormitorio 2 y el de las cuchetas.</p>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta alta</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Dormitorio 2</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="19" aria-label="Ver en grande: Dormitorio 2 con cama doble" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio2-a.jpg" alt="Dormitorio 2 con cama doble" class="ph"></button><button type="button" data-foto="20" aria-label="Ver en grande: Dormitorio 2 con placard" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio2-b.jpg" alt="Dormitorio 2 con placard" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">En la planta alta. Cama doble con sommier, cómoda y placard con puertas corredizas. Ventilador de techo con luz y persiana que oscurece por completo.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Sommier doble</span><span class="chip">Ventilador de techo</span><span class="chip">Placard corredizo</span><span class="chip">Persiana blackout</span><span class="chip">Blancos incluidos</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Planta alta</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Dormitorio 3</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="21" aria-label="Ver en grande: Dormitorio con dos cuchetas" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio3.jpg" alt="Dormitorio con dos cuchetas" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">También en la planta alta: dos cuchetas de madera, cuadros infantiles y persiana que no deja pasar la luz.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">4 camas simples</span><span class="chip">Persiana blackout</span><span class="chip">Blancos incluidos</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Garage</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Dormitorio 4</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="22" aria-label="Ver en grande: Dormitorio 4 con ventana al jardín" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio4-a.jpg" alt="Dormitorio 4 con ventana al jardín" class="ph"></button><button type="button" data-foto="23" aria-label="Ver en grande: Dormitorio 4 con salida al garage" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/dormitorio4-b.jpg" alt="Dormitorio 4 con salida al garage" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">En el garage, en desnivel, unos escalones hacia abajo. Cama simple, ropero, persiana blackout y ventana al jardín.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Cama simple</span><span class="chip">Ropero</span><span class="chip">Persiana blackout</span><span class="chip">Vista al jardín</span><span class="chip">Blancos incluidos</span></div>
+</article>
+
+<article style="display: flex; flex-direction: column; gap: 14px">
+<p class="lvl">Garage</p>
+<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 21px; font-weight: 700">Garage doble</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><button type="button" data-foto="24" aria-label="Ver en grande: Garage con estantes y herramientas" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/garage1.jpg" alt="Garage con estantes y herramientas" class="ph"></button><button type="button" data-foto="25" aria-label="Ver en grande: Reposeras y sombrilla colgadas en el garage" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/garage2.jpg" alt="Reposeras y sombrilla colgadas en el garage" class="ph"></button><button type="button" data-foto="26" aria-label="Ver en grande: Ducha en el garage" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; border-radius: 12px"><img src="img/ducha.jpg" alt="Ducha en el garage" class="ph"></button></div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 760px">Garage doble cubierto, con portón de dos hojas (mide 9 x 2,80 m). Tiene una ducha para sacarse la arena al volver de la playa, y ahí está todo el equipo de playa: sombrillas, reposeras y juegos para los chicos (baldes y rastrillos), listos para bajar al mar.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Garage doble</span><span class="chip">Ducha para después de la playa</span><span class="chip">Reposeras plegables</span><span class="chip">Sombrillas</span><span class="chip">Juegos de playa</span><span class="chip">Manguera</span><span class="chip">Cortacésped y bordeadora</span></div>
+</article>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 18px; border-top: 1px solid #E2DED6; padding-top: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-size: 26px; font-weight: 800">Dónde queda</h2>
+<p style="margin: 0; font-size: 16px; color: #5E5A53; line-height: 1.6; max-width: 760px">En el centro de Monte Hermoso, provincia de Buenos Aires. Sobre Antonio B. Costa, entre Av. Argentina y la playa, a unos 20 metros del mar.</p>
+</div>
+<button type="button" data-foto="28" aria-label="Ver en grande: Mapa: la casa en Antonio B. Costa 53, entre Av. Argentina y la playa" style="padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%"><img src="img/mapa.jpg" alt="Mapa: la casa en Antonio B. Costa 53, entre Av. Argentina y la playa" style="width: 100%; height: auto; border-radius: 14px; border: 1px solid #E2DED6; display: block"></button>
+</section>
+
+<footer style="display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; align-items: center; border-top: 1px solid #E2DED6; padding-top: 20px; font-size: 16px; color: #5E5A53">
+<p style="margin: 0">Costa 53 · Monte Hermoso</p>
+<p style="margin: 0">Consultas: <a href="tel:+542914026512" style="color: #1D6763; font-weight: 600; text-decoration: none">291 402-6512</a></p>
+</footer>
+
+</div>
+
+
+</div>
+<dialog id="visor" aria-label="Fotos de la casa">
+<div class="vtop"><p id="vcount"></p><button type="button" id="vclose" aria-label="Cerrar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="vmid"><button type="button" id="vprev" aria-label="Foto anterior"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><img id="vimg" alt=""><button type="button" id="vnext" aria-label="Foto siguiente"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<p id="vcap"></p>
+</dialog>
+<script>
+(function(){
+  var fotos=[{"src": "img/frente.jpg", "alt": "Frente completo de la casa con cobertizo y lugar para el auto"}, {"src": "img/galeria-entrada.jpg", "alt": "Galería de entrada"}, {"src": "img/living1.jpg", "alt": "Living con salamandra y sillón"}, {"src": "img/living2.jpg", "alt": "Living integrado al comedor"}, {"src": "img/comedor1.jpg", "alt": "Comedor integrado al jardín por dos puertas ventana"}, {"src": "img/comedor2.jpg", "alt": "Comedor con mesa para ocho"}, {"src": "img/parrilla-interior.jpg", "alt": "Parrilla interior en el comedor"}, {"src": "img/cocina1.jpg", "alt": "Cocina con mesada de granito"}, {"src": "img/cocina2.jpg", "alt": "Cocina con heladera y alacenas"}, {"src": "img/cocina3.jpg", "alt": "Espacio de guardado junto a la cocina"}, {"src": "img/bano-a.jpg", "alt": "Baño con vanitory"}, {"src": "img/bano-b.jpg", "alt": "Sector de inodoro y bidet"}, {"src": "img/galeria-fondo1.jpg", "alt": "Galería con mesa larga"}, {"src": "img/galeria-fondo2.jpg", "alt": "Galería y jardín con césped"}, {"src": "img/parrilla-exterior.jpg", "alt": "Parrilla con barra de madera"}, {"src": "img/suite1.jpg", "alt": "Suite con cama doble"}, {"src": "img/suite2.jpg", "alt": "Suite con placares y televisor"}, {"src": "img/suite-bano.jpg", "alt": "Baño de la suite"}, {"src": "img/escalera.jpg", "alt": "Escalera que une el comedor con la planta alta"}, {"src": "img/dormitorio2-a.jpg", "alt": "Dormitorio 2 con cama doble"}, {"src": "img/dormitorio2-b.jpg", "alt": "Dormitorio 2 con placard"}, {"src": "img/dormitorio3.jpg", "alt": "Dormitorio con dos cuchetas"}, {"src": "img/dormitorio4-a.jpg", "alt": "Dormitorio 4 con ventana al jardín"}, {"src": "img/dormitorio4-b.jpg", "alt": "Dormitorio 4 con salida al garage"}, {"src": "img/garage1.jpg", "alt": "Garage con estantes y herramientas"}, {"src": "img/garage2.jpg", "alt": "Reposeras y sombrilla colgadas en el garage"}, {"src": "img/ducha.jpg", "alt": "Ducha en el garage"}, {"src": "img/mapa.jpg", "alt": "Mapa: la casa en Antonio B. Costa 53, entre Av. Argentina y la playa"}, {"src": "img/mapa.jpg", "alt": "Mapa: la casa en Antonio B. Costa 53, entre Av. Argentina y la playa"}], i=0, d=document.getElementById('visor'), img=document.getElementById('vimg');
+  function show(){img.src=fotos[i].src;img.alt=fotos[i].alt;document.getElementById('vcap').textContent=fotos[i].alt;document.getElementById('vcount').textContent=(i+1)+' / '+fotos.length;}
+  function open(k){i=k;show();if(d.showModal){d.showModal();}else{d.setAttribute('open','');}}
+  function close(){if(d.close){d.close();}else{d.removeAttribute('open');}}
+  function go(s){i=(i+s+fotos.length)%fotos.length;show();}
+  document.querySelectorAll('[data-foto]').forEach(function(b){b.addEventListener('click',function(){open(+b.getAttribute('data-foto'));});});
+  document.getElementById('vclose').addEventListener('click',function(e){e.stopPropagation();close();});
+  document.getElementById('vprev').addEventListener('click',function(e){e.stopPropagation();go(-1);});
+  document.getElementById('vnext').addEventListener('click',function(e){e.stopPropagation();go(1);});
+  img.addEventListener('click',function(e){e.stopPropagation();});
+  d.addEventListener('click',close);
+  d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1);});
+  var x0=null;
+  d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null;});
+})();
+</script>
+</body>
+</html>

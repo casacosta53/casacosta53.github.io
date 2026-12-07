@@ -1,0 +1,56 @@
+CASA COSTA 53 · MONTE HERMOSO — SITIO WEB
+==========================================
+
+Contenido de esta carpeta
+-------------------------
+index.html   La página completa (diseño, textos y visor de fotos).
+img/         Las 28 fotos y el mapa que usa la página.
+LEEME.txt    Este archivo.
+
+La página funciona sola, sin Claude y sin iniciar sesión. Se adapta a
+celulares y computadoras. Tocando cualquier foto se abre en grande y se
+puede pasar con las flechas, deslizando el dedo en el celular o con las
+flechas del teclado. Esc o la X la cierran.
+
+Importante: index.html y la carpeta img/ tienen que quedar siempre juntos,
+en el mismo nivel.
+
+
+OPCIÓN 1 — NETLIFY (la más fácil, sin cuenta técnica)
+-----------------------------------------------------
+1. Entrá a https://app.netlify.com/drop
+2. Creá una cuenta gratis (o entrá con Google) si te lo pide.
+3. Arrastrá la CARPETA COMPLETA (la que tiene index.html e img/) a la página.
+4. En unos segundos te da un link público, del tipo
+   https://nombre-al-azar.netlify.app
+5. Para cambiar el nombre del link: Site configuration > Change site name
+   (por ejemplo: casa-costa-53 → https://casa-costa-53.netlify.app).
+
+Para actualizarla más adelante: en el sitio de Netlify, pestaña "Deploys",
+arrastrá de nuevo la carpeta con los archivos nuevos.
+
+
+OPCIÓN 2 — GITHUB PAGES
+-----------------------
+1. Creá una cuenta en https://github.com (gratis).
+2. Botón "New" para crear un repositorio nuevo. Nombre: casa-costa-53.
+   Dejalo en "Public" y tocá "Create repository".
+3. En el repositorio, tocá "uploading an existing file" (o Add file >
+   Upload files) y arrastrá index.html y la carpeta img/.
+   Tocá "Commit changes".
+4. Andá a Settings > Pages. En "Branch" elegí "main" y carpeta "/ (root)".
+   Tocá "Save".
+5. En uno o dos minutos la página queda publicada en:
+   https://TU-USUARIO.github.io/casa-costa-53/
+
+
+OTRA ALTERNATIVA
+----------------
+También tenés el archivo index.html "todo en uno" (con las fotos adentro
+del mismo archivo). Sirve para mandarlo por mail o abrirlo directo en la
+computadora, y también se puede subir solo a Netlify o GitHub Pages.
+Pesa más (unos 4 MB) y carga un poco más lento en el celular, por eso para
+publicar se recomienda esta carpeta.
+
+
+Consultas: 291 402-6512
